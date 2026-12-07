@@ -1,7 +1,3 @@
-/* GENERAL PAGE STYLES */
-
-body {}
-
 ::-webkit-scrollbar {
     display: none;
 }
@@ -159,13 +155,14 @@ body.nervousbody {
     min-height: 400px;
     /* Keeps text above the background layer */
     z-index: 1;
-    background-color: #ffffff;
+    background-color: #c3eaff3e;
 
 
 }
 
 .skelebody::before {
     margin-bottom: -100px;
+
 
     content: "";
     position: absolute;
@@ -209,10 +206,6 @@ body.musclebody {
 
 
 }
-
-
-
-/* MAIN CONTENT AND HEADINGS */
 
 #wrapper {
     width: 78%;
@@ -277,8 +270,6 @@ h2.skincaption {
 
 }
 
-
-
 .skinstuff {
 
     display: flex;
@@ -286,9 +277,6 @@ h2.skincaption {
     margin-top: -450px;
     margin-bottom: -100px;
 }
-
-
-
 
 
 .intro {
@@ -313,7 +301,6 @@ h2.skincaption {
     text-shadow: 2px 2px 2px #350064;
 
 }
-
 
 
 .introstuff .im3 {
@@ -420,8 +407,6 @@ h2.skincaption {
 
 }
 
-h3 {}
-
 
 nav a:hover {
     color: darkgrey;
@@ -436,14 +421,12 @@ nav a:hover {
     color: gray;
 }
 
-/* SECTIONS AND ARTICLES */
 
 section {
     margin-bottom: 30px;
     text-align: justify;
 }
 
-/* Add extra space below the final paragraph */
 article p:last-child {
     margin-bottom: 80px;
 }
@@ -453,7 +436,6 @@ article h3 {
     color: darkgray;
 }
 
-/* FOOTER */
 
 footer {
     margin-top: 20px;
@@ -515,30 +497,6 @@ footer {
     color: #2e2e2e;
 }
 
-
-/* Story Page Layout */
-/* Left column of the story page */
-.left_stories {
-    /* Span five grid columns, from line 1 to line 6 */
-    grid-column: 1 / 6;
-    margin: 0;
-    padding: 0;
-}
-
-/* Right column containing the story text */
-.stories {
-    grid-column: 7 / 13;
-    margin: 0;
-    padding: 0;
-    font-size: 1.2em;
-    line-height: 1.5em;
-}
-
-.stories p {
-    margin-top: 0;
-}
-
-/* DESKTOP IMAGE GRID */
 
 .pict1 {
     background-image: url("assets/fingerprint.jpg");
@@ -603,11 +561,6 @@ figcaption {
 }
 
 
-.im:hover {}
-
-/* FIRST AND SECOND ROWS */
-
-/* Image 1: upper left position */
 .im1 {
     max-width: 100%;
     height: auto;
@@ -625,7 +578,6 @@ figcaption {
     height: auto;
 }
 
-.im3 {}
 
 .gridstuff {
     margin-top: 400px;
@@ -834,31 +786,6 @@ figcaption {
     font-size: small;
 }
 
-
-
-
-/* END OF THE DESKTOP IMAGE GRID */
-
-/* SOCIAL MEDIA LINKS */
-
-.social a {
-    color: gray;
-    font-size: 30px;
-}
-
-.social a:hover {
-    color: lightgrey;
-    font-size: 30px;
-}
-
-.social p {
-    margin-top: 10px;
-    margin-bottom: 30px;
-    color: gray;
-    text-align: center;
-    /* Use 80% of the inherited font size */
-    font-size: 0.8em;
-}
 
 @view-transition {
     navigation: auto;
