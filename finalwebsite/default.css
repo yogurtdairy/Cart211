@@ -5,14 +5,9 @@
 body.skin1body {
     background: linear-gradient(to right,
             #00000023 0%,
-            /* Left side color */
             transparent 20%,
-            /* Fades out by 20% */
             transparent 80%,
-            /* Stays clear until 80% */
-            #00000023 100%
-            /* Right side color */
-        ),
+            #00000023 100%),
         url("assets/testing6-removebg-preview.png");
 
 
@@ -29,14 +24,9 @@ body.skin1body {
 body.skin2body {
     background: linear-gradient(to right,
             #00000023 0%,
-            /* Left side color */
             transparent 20%,
-            /* Fades out by 20% */
             transparent 80%,
-            /* Stays clear until 80% */
-            #00000023 100%
-            /* Right side color */
-        ), linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 1)),
+            #00000023 100%), linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 1)),
         url("assets/background1.jpg");
     background-position: center;
     background-repeat: no-repeat;
@@ -50,14 +40,9 @@ body.skin2body {
 body.organs1body {
     background: linear-gradient(to right,
             #00000023 0%,
-            /* Left side color */
             transparent 20%,
-            /* Fades out by 20% */
             transparent 80%,
-            /* Stays clear until 80% */
-            #00000023 100%
-            /* Right side color */
-        ), linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 0, 0, 0.5)),
+            #00000023 100%), linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 0, 0, 0.5)),
         url("assets/trippy2.jpg");
     background-position: center;
     background-repeat: no-repeat;
@@ -92,14 +77,9 @@ body.organs2body {
 body.nervousbody {
     background: linear-gradient(to right,
             #6600004e 0%,
-            /* Left side color */
             transparent 20%,
-            /* Fades out by 20% */
             transparent 80%,
-            /* Stays clear until 80% */
-            #6600004e 100%
-            /* Right side color */
-        ), url("assets/brainy.jpg");
+            #6600004e 100%), url("assets/brainy.jpg");
     background-color: black;
     background-position: center;
     background-repeat: no-repeat;
@@ -110,7 +90,6 @@ body.nervousbody {
 .veinsbody {
     position: relative;
     min-height: 400px;
-    /* Keeps text above the background layer */
     z-index: 1;
     background-color: #800015;
 
@@ -131,14 +110,10 @@ body.nervousbody {
     content: "";
     position: absolute;
     inset: 0;
-    /* Stretches to fill the entire container */
     background-image: url("assets/organsimage.jpg");
     background-size: cover;
     background-position: center;
     z-index: -1;
-    /* Places the image behind the text */
-
-    /* Animation settings */
     opacity: 0;
     animation: fadeInBg 5s ease-out forwards;
 }
@@ -153,7 +128,6 @@ body.nervousbody {
 .skelebody {
     position: relative;
     min-height: 400px;
-    /* Keeps text above the background layer */
     z-index: 1;
     background-color: #c3eaff3e;
 
@@ -167,14 +141,10 @@ body.nervousbody {
     content: "";
     position: absolute;
     inset: 0;
-    /* Stretches to fill the entire container */
     background-image: url("assets/ribcage.jpg");
     background-size: cover;
 
     z-index: -1;
-    /* Places the image behind the text */
-
-    /* Animation settings */
     opacity: 0;
     animation: fadeInBg 5s ease-out forwards;
 }
@@ -703,7 +673,6 @@ figcaption {
     display: block;
 
     break-inside: avoid;
-    /* Prevents images from splitting across columns */
     justify-content: space-between;
 }
 
