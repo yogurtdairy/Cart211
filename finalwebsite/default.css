@@ -46,6 +46,29 @@ body.skin2body {
 
 }
 
+
+body.organs1body {
+    background: linear-gradient(to right,
+            #00000023 0%,
+            /* Left side color */
+            transparent 20%,
+            /* Fades out by 20% */
+            transparent 80%,
+            /* Stays clear until 80% */
+            #00000023 100%
+            /* Right side color */
+        ), linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 0, 0, 0.5)),
+        url("assets/trippy2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 50px;
+    background-size: cover;
+    background-color: #ff002b;
+
+
+
+}
+
 body.tbdbody {
     background: linear-gradient(rgba(0, 0, 0, 0.10), rgb(0, 0, 0, 0.10)),
         url("assets/waterdrips.gif");
@@ -161,9 +184,30 @@ h2.skincaption {
     margin-top: -50px;
 }
 
+.introstufforg {
+    font-size: 1.4em;
+    font-family: "Goldman", sans-serif;
+    cursor: not-allowed;
+    margin-top: -50px;
+    color: white;
+    text-shadow: 2px 2px 2px #350064;
+
+}
+
 
 
 .introstuff .im3 {
+    display: block;
+    width: 300px;
+    margin-left: auto;
+    border-radius: 30px;
+
+    height: auto;
+
+
+}
+
+.introstufforg .im3 {
     display: block;
     width: 300px;
     margin-left: auto;
@@ -186,10 +230,28 @@ h2.skincaption {
     cursor: not-allowed;
 }
 
+.secondstufforg {
+    font-size: 1.4em;
+    font-family: "Goldman", sans-serif;
+    cursor: not-allowed;
+    color: white;
+    text-shadow: 2px 2px 2px #350064;
+}
+
 .secondstuff .im4 {
     display: block;
     margin-right: auto;
     width: 200px;
+    border-radius: 30px;
+    margin-top: -20px;
+
+}
+
+.secondstufforg .im4 {
+    display: block;
+    margin-right: auto;
+    width: 300px;
+    height: auto;
     border-radius: 30px;
     margin-top: -20px;
 
@@ -209,9 +271,28 @@ h2.skincaption {
     cursor: not-allowed;
 }
 
+.thirdstufforg {
+    font-size: 1.4em;
+    font-family: "Goldman", sans-serif;
+    cursor: not-allowed;
+    margin-top: 80px;
+    color: white;
+    text-shadow: 2px 2px 2px #350064;
+}
+
 .thirdstuff .im5 {
     display: block;
     width: 200px;
+    margin-left: auto;
+    border-radius: 30px;
+    margin-top: -10px;
+    margin-bottom: 110px;
+
+}
+
+.thirdstufforg .im5 {
+    display: block;
+    width: 300px;
     margin-left: auto;
     border-radius: 30px;
     margin-top: -10px;
@@ -348,6 +429,14 @@ footer {
     margin-bottom: -150px;
 }
 
+.pict2org {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -800px;
+    margin-bottom: -140px;
+}
+
 .pict3 {
     display: grid;
     place-items: right;
@@ -391,9 +480,12 @@ figcaption {
 
 .im2 {
     width: 470px;
-    /* Increases width to 600px */
     height: auto;
-    /* Scales height proportionally */
+}
+
+.im2org {
+    width: 320px;
+    height: auto;
 }
 
 .im3 {}
