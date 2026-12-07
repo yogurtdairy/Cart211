@@ -151,29 +151,32 @@ h2.skincaption {
 .intro {
     display: flex;
     justify-content: flex-end;
-
+    margin-bottom: 10px;
 }
 
 .introstuff {
     font-size: 1.4em;
     font-family: "Goldman", sans-serif;
     cursor: not-allowed;
+    margin-top: -50px;
 }
 
 
 
 .introstuff .im3 {
     display: block;
-    width: 350px;
+    width: 300px;
     margin-left: auto;
     border-radius: 30px;
-    margin-top: -10px;
+
+    height: auto;
 
 
 }
 
 .second {
     margin-top: -80px;
+    margin-bottom: 30px;
 
 }
 
@@ -186,9 +189,9 @@ h2.skincaption {
 .secondstuff .im4 {
     display: block;
     margin-right: auto;
-    width: 300px;
+    width: 200px;
     border-radius: 30px;
-    margin-top: -10px;
+    margin-top: -20px;
 
 }
 
@@ -208,10 +211,11 @@ h2.skincaption {
 
 .thirdstuff .im5 {
     display: block;
-    width: 350px;
+    width: 200px;
     margin-left: auto;
     border-radius: 30px;
     margin-top: -10px;
+    margin-bottom: 110px;
 
 }
 
@@ -263,6 +267,8 @@ footer {
     text-decoration: none;
     color: black;
     font-size: 3em;
+    display: flex;
+    justify-content: flex-end;
 
 }
 
@@ -278,6 +284,21 @@ footer {
     background-color: rgb(255, 255, 255);
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
+
+.deeperbuttonskin2 {
+    text-decoration: none;
+    color: black;
+    font-family: "Rubik Maps", sans-serif;
+    font-size: 50px;
+    transition: transform 0.3s ease;
+    padding: 4px 12px;
+    border-radius: 12px;
+    margin-right: auto;
+    background-color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+
+}
+
 
 .deeperbutton:hover {
     color: #2e2e2e;
@@ -323,8 +344,8 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: -1100px;
-    margin-bottom: -100px;
+    margin-top: -840px;
+    margin-bottom: -150px;
 }
 
 .pict3 {
@@ -369,7 +390,7 @@ figcaption {
 }
 
 .im2 {
-    width: 700px;
+    width: 470px;
     /* Increases width to 600px */
     height: auto;
     /* Scales height proportionally */
