@@ -154,6 +154,43 @@ body.nervousbody {
 }
 
 
+.skelebody {
+    position: relative;
+    min-height: 400px;
+    /* Keeps text above the background layer */
+    z-index: 1;
+    background-color: #ffffff;
+
+
+}
+
+.skelebody::before {
+    margin-bottom: -100px;
+
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* Stretches to fill the entire container */
+    background-image: url("assets/ribcage.jpg");
+    background-size: cover;
+
+    z-index: -1;
+    /* Places the image behind the text */
+
+    /* Animation settings */
+    opacity: 0;
+    animation: fadeInBg 5s ease-out forwards;
+}
+
+@keyframes fadeInBg {
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+
 body.cellsbody {
     background:
         url("assets/calls.png");
@@ -603,6 +640,17 @@ figcaption {
 
 }
 
+.im6 {
+    display: block;
+    margin-left: auto;
+    opacity: 0;
+    max-width: 30%;
+    height: auto;
+}
+
+.im6:hover {
+    opacity: 1;
+}
 
 .gridstuff img {
     width: 100%;
